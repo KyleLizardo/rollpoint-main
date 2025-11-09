@@ -1,0 +1,718 @@
+/* Reports Container */
+.reports-container {
+  padding: 1.5rem;
+}
+
+/* Header */
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.header-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.export-overall-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  background-color: #059669;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.export-overall-btn:hover {
+  background-color: #047857;
+}
+
+/* Filters Section */
+.filters-section {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 140px; /* allow groups to shrink a bit */
+  flex: 0 1 220px; /* base width, allow wrapping when space is tight */
+}
+
+.filter-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.filter-select {
+  padding: 0.625rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  background: white;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: #059669;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.1);
+}
+
+.timeframe-buttons {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  max-width: 100%;
+}
+
+.timeframe-btn {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+  background-color: white;
+  color: #6b7280;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex: 0 1 auto; /* allow shrinking if needed */
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.timeframe-btn:hover {
+  background-color: #f9fafb;
+}
+
+.timeframe-btn.active {
+  background-color: #059669;
+  color: white;
+  border-color: #059669;
+}
+
+.export-pdf-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1rem;
+  background-color: #059669;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.export-pdf-btn:hover {
+  background-color: #047857;
+}
+
+/* Empty State */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.empty-icon {
+  height: 4rem;
+  width: 4rem;
+  color: #d1d5db;
+  margin-bottom: 1rem;
+}
+
+.empty-state h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+/* Loading */
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+}
+
+/* Report Content */
+.report-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Student Reports Specific Styles */
+.student-info-card {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  background: white;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.student-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.student-details h2 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.student-meta {
+  display: flex;
+  gap: 0.5rem;
+  color: #6b7280;
+  font-size: 0.875rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.student-meta span {
+  display: inline-block;
+}
+
+.performance-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+
+.summary-item {
+  background: #f9fafb;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.summary-label {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.summary-value {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.summary-value.success {
+  color: #16a34a;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.stat-card-title {
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.stat-card-value {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.stat-card-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-card-icon.green {
+  background-color: #f0fdf4;
+}
+
+.stat-card-icon.blue {
+  background-color: #dbeafe;
+}
+
+.icon-sm {
+  height: 1rem;
+  width: 1rem;
+}
+
+.icon-md {
+  height: 1.5rem;
+  width: 1.5rem;
+  color: #16a34a;
+}
+
+.stat-card-icon.green .icon-md {
+  color: #16a34a;
+}
+
+.stat-card-icon.blue .icon-md {
+  color: #2563eb;
+}
+
+/* Attendance Status Grid */
+.attendance-status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.status-card {
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  border: 1px solid;
+}
+
+.status-card.present {
+  background-color: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.status-card.late {
+  background-color: #fffbeb;
+  border-color: #fde68a;
+}
+
+.status-card.absent {
+  background-color: #fef2f2;
+  border-color: #fecaca;
+}
+
+.status-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.status-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.status-card.present .status-label {
+  color: #15803d;
+}
+
+.status-card.late .status-label {
+  color: #d97706;
+}
+
+.status-card.absent .status-label {
+  color: #dc2626;
+}
+
+.status-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.status-card.present .status-value {
+  color: #15803d;
+}
+
+.status-card.late .status-value {
+  color: #d97706;
+}
+
+.status-card.absent .status-value {
+  color: #dc2626;
+}
+
+.status-icon {
+  height: 2rem;
+  width: 2rem;
+}
+
+.status-card.present .status-icon {
+  color: #15803d;
+}
+
+.status-card.late .status-icon {
+  color: #d97706;
+}
+
+.status-card.absent .status-icon {
+  color: #dc2626;
+}
+
+/* Analytics Grid */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.chart-card {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.card-title.risk-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.risk-icon {
+  height: 1.25rem;
+  width: 1.25rem;
+  color: #dc2626;
+}
+
+/* Insights Content */
+.insights-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.insight-item {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid;
+}
+
+.insight-item.peak-hour {
+  background-color: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.insight-item.peak-day {
+  background-color: #dbeafe;
+  border-color: #93c5fd;
+}
+
+.insight-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.insight-icon {
+  height: 1rem;
+  width: 1rem;
+}
+
+.insight-item.peak-hour .insight-icon {
+  color: #16a34a;
+}
+
+.insight-item.peak-day .insight-icon {
+  color: #2563eb;
+}
+
+.insight-label {
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.insight-item.peak-hour .insight-label {
+  color: #16a34a;
+}
+
+.insight-item.peak-day .insight-label {
+  color: #2563eb;
+}
+
+.insight-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Performers List */
+.performers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.performer-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+  transition: transform 0.2s;
+}
+
+.performer-item:hover {
+  transform: translateX(4px);
+}
+
+.performer-item.needs-improvement {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.performer-rank {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background-color: #16a34a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.performer-item.needs-improvement .performer-rank {
+  background-color: #dc2626;
+}
+
+.performer-details {
+  flex: 1;
+}
+
+.performer-name {
+  font-weight: 500;
+  color: #374151;
+  font-size: 0.9375rem;
+}
+
+.performer-info {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.performer-stats {
+  text-align: right;
+}
+
+.performer-rate {
+  color: #16a34a;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.performer-rate.low {
+  color: #dc2626;
+}
+
+.performer-counts {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* Risk List */
+.risk-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.risk-item {
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid;
+}
+
+.risk-item.risk-high {
+  background-color: #fef2f2;
+  border-color: #fecaca;
+}
+
+.risk-item.risk-medium {
+  background-color: #fffbeb;
+  border-color: #fde68a;
+}
+
+.risk-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.risk-details {
+  flex: 1;
+}
+
+.risk-name {
+  font-weight: 600;
+}
+
+.risk-item.risk-high .risk-name {
+  color: #dc2626;
+}
+
+.risk-item.risk-medium .risk-name {
+  color: #d97706;
+}
+
+.risk-info {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 0.125rem;
+}
+
+.risk-factors {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+.risk-score {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.375rem;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.risk-item.risk-high .risk-score {
+  background-color: #dc2626;
+}
+
+.risk-item.risk-medium .risk-score {
+  background-color: #d97706;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .reports-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .filters-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-group {
+    min-width: 100%;
+  }
+
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Make timeframe buttons more compact on small screens */
+  .timeframe-btn {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* Filter Actions */
+.filter-actions {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  flex: 0 0 auto; /* don't grow - keeps export aligned and lets other groups wrap */
+  margin-left: auto; /* push actions to the right when there's room */
+}
+
+.export-pdf-btn,
+.export-overall-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.export-pdf-btn {
+  background-color: #059669;
+  color: white;
+}
+
+.export-pdf-btn:hover {
+  background-color: #047857;
+}
+
+.export-overall-btn {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.export-overall-btn:hover {
+  background-color: #2563eb;
+}
